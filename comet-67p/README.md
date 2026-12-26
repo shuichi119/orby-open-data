@@ -1,6 +1,13 @@
 # Comet 67P/Churyumov–Gerasimenko
 
-Adapted from the [shape model by Mattias Malmer](https://planetary.org/articles/1212-new-shapemodel) (December 2014), which was made from ESA/Rosetta images.
+Adapted from the [shape model by Mattias Malmer](https://planetary.org/articles/1212-new-shapemodel) (version of December 7, 2014), announced on [the author's blog](https://web.archive.org/web/20160324031854/http://mattias.malmer.nu/2014/12/new-shapemodel/) (archived copy).
+
+**Shape model:** Copyright Mattias Malmer, CC BY-SA 3.0
+
+**Source image credits**, as given by the author:
+
+- ESA/Rosetta/NAVCAM
+- ESA/Rosetta/MPS for OSIRIS Team MPS/UPD/LAM/IAA/SSO/INTA/UPM/DASP/IDA
 
 **License:** [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) ([full text](LICENSE.txt)), the same as the original.
 
