@@ -1,0 +1,4 @@
+newmtl comet
+Kd 1 1 1
+map_Kd probe-comet-67p-0.jpg
+norm probe-comet-67p-0-normal.jpg
